@@ -1,0 +1,20 @@
+# docker compose up --build        API em http://localhost:8080/docs, vetores no Postgres
+services:
+  banco:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: arquivo
+      POSTGRES_USER: arquivo
+      POSTGRES_PASSWORD: so-para-desenvolvimento
+    ports: ["127.0.0.1:5433:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U arquivo"]
+      interval: 3s
+      retries: 20
+  api:
+    build: .
+    environment:
+      ARQUIVO_PG_URL: postgresql://arquivo:so-para-desenvolvimento@banco:5432/arquivo
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on:
+      banco: { condition: service_healthy }

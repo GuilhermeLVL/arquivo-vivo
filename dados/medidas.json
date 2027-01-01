@@ -1,0 +1,686 @@
+{
+ "ajuste": {
+  "A": {
+   "palavra": {
+    "n": 894,
+    "extratos": 298,
+    "acerto1": 0.8512,
+    "ic1": [
+     0.8165,
+     0.8848
+    ],
+    "acerto5": 0.9664,
+    "ic5": [
+     0.9474,
+     0.9821
+    ],
+    "mrr": 0.901,
+    "exato1": 0.8054,
+    "exato5": 0.953,
+    "exatoMrr": 0.8696,
+    "ms": 0.31
+   },
+   "significado": {
+    "n": 894,
+    "extratos": 298,
+    "acerto1": 0.7707,
+    "ic1": [
+     0.7315,
+     0.8065
+    ],
+    "acerto5": 0.9374,
+    "ic5": [
+     0.9195,
+     0.953
+    ],
+    "mrr": 0.842,
+    "exato1": 0.7204,
+    "exato5": 0.9172,
+    "exatoMrr": 0.8077,
+    "ms": 0.17
+   },
+   "hibrida": {
+    "n": 894,
+    "extratos": 298,
+    "acerto1": 0.8624,
+    "ic1": [
+     0.8277,
+     0.896
+    ],
+    "acerto5": 0.9732,
+    "ic5": [
+     0.9586,
+     0.9855
+    ],
+    "mrr": 0.9116,
+    "exato1": 0.8143,
+    "exato5": 0.9575,
+    "exatoMrr": 0.8791,
+    "ms": 0.47
+   },
+   "reordenada": {
+    "n": 894,
+    "extratos": 298,
+    "acerto1": 0.8747,
+    "ic1": [
+     0.8423,
+     0.9038
+    ],
+    "acerto5": 0.981,
+    "ic5": [
+     0.9687,
+     0.9911
+    ],
+    "mrr": 0.9216,
+    "exato1": 0.8289,
+    "exato5": 0.9676,
+    "exatoMrr": 0.8898,
+    "ms": 1.48
+   }
+  },
+  "B": {
+   "palavra": {
+    "n": 864,
+    "extratos": 298,
+    "acerto1": 0.9641,
+    "ic1": [
+     0.9498,
+     0.9772
+    ],
+    "acerto5": 0.9896,
+    "ic5": [
+     0.9815,
+     0.9965
+    ],
+    "mrr": 0.9759,
+    "exato1": 0.9572,
+    "exato5": 0.9896,
+    "exatoMrr": 0.9724,
+    "ms": 0.51
+   },
+   "significado": {
+    "n": 864,
+    "extratos": 298,
+    "acerto1": 0.5382,
+    "ic1": [
+     0.4942,
+     0.5815
+    ],
+    "acerto5": 0.7106,
+    "ic5": [
+     0.6709,
+     0.7491
+    ],
+    "mrr": 0.6172,
+    "exato1": 0.5301,
+    "exato5": 0.7095,
+    "exatoMrr": 0.6127,
+    "ms": 0.18
+   },
+   "hibrida": {
+    "n": 864,
+    "extratos": 298,
+    "acerto1": 0.9572,
+    "ic1": [
+     0.94,
+     0.9732
+    ],
+    "acerto5": 0.9907,
+    "ic5": [
+     0.9827,
+     0.9966
+    ],
+    "mrr": 0.9716,
+    "exato1": 0.9491,
+    "exato5": 0.9896,
+    "exatoMrr": 0.9671,
+    "ms": 0.75
+   },
+   "reordenada": {
+    "n": 864,
+    "extratos": 298,
+    "acerto1": 0.9769,
+    "ic1": [
+     0.9639,
+     0.9884
+    ],
+    "acerto5": 0.9942,
+    "ic5": [
+     0.9885,
+     0.9988
+    ],
+    "mrr": 0.9841,
+    "exato1": 0.9699,
+    "exato5": 0.9942,
+    "exatoMrr": 0.9806,
+    "ms": 2.11
+   }
+  },
+  "todas": {
+   "palavra": {
+    "n": 1758,
+    "extratos": 298,
+    "acerto1": 0.9067,
+    "ic1": [
+     0.8869,
+     0.9253
+    ],
+    "acerto5": 0.9778,
+    "ic5": [
+     0.9681,
+     0.9869
+    ],
+    "mrr": 0.9378,
+    "exato1": 0.88,
+    "exato5": 0.971,
+    "exatoMrr": 0.9201,
+    "ms": 0.42
+   },
+   "significado": {
+    "n": 1758,
+    "extratos": 298,
+    "acerto1": 0.6564,
+    "ic1": [
+     0.627,
+     0.6857
+    ],
+    "acerto5": 0.8259,
+    "ic5": [
+     0.8051,
+     0.8467
+    ],
+    "mrr": 0.7315,
+    "exato1": 0.6268,
+    "exato5": 0.8151,
+    "exatoMrr": 0.7119,
+    "ms": 0.18
+   },
+   "hibrida": {
+    "n": 1758,
+    "extratos": 298,
+    "acerto1": 0.909,
+    "ic1": [
+     0.8905,
+     0.9278
+    ],
+    "acerto5": 0.9818,
+    "ic5": [
+     0.9744,
+     0.9886
+    ],
+    "mrr": 0.9411,
+    "exato1": 0.8805,
+    "exato5": 0.9733,
+    "exatoMrr": 0.9224,
+    "ms": 0.63
+   },
+   "reordenada": {
+    "n": 1758,
+    "extratos": 298,
+    "acerto1": 0.9249,
+    "ic1": [
+     0.9068,
+     0.9419
+    ],
+    "acerto5": 0.9875,
+    "ic5": [
+     0.9812,
+     0.9932
+    ],
+    "mrr": 0.9523,
+    "exato1": 0.8982,
+    "exato5": 0.9807,
+    "exatoMrr": 0.9345,
+    "ms": 1.82
+   }
+  }
+ },
+ "prova": {
+  "A": {
+   "palavra": {
+    "n": 753,
+    "extratos": 251,
+    "acerto1": 0.668,
+    "ic1": [
+     0.6135,
+     0.7224
+    ],
+    "acerto5": 0.8446,
+    "ic5": [
+     0.8021,
+     0.8871
+    ],
+    "mrr": 0.7372,
+    "exato1": 0.5538,
+    "exato5": 0.668,
+    "exatoMrr": 0.6164,
+    "ms": 0.37
+   },
+   "significado": {
+    "n": 753,
+    "extratos": 251,
+    "acerto1": 0.5843,
+    "ic1": [
+     0.5325,
+     0.6335
+    ],
+    "acerto5": 0.8459,
+    "ic5": [
+     0.8127,
+     0.8792
+    ],
+    "mrr": 0.6979,
+    "exato1": 0.4807,
+    "exato5": 0.6414,
+    "exatoMrr": 0.5622,
+    "ms": 0.17
+   },
+   "hibrida": {
+    "n": 753,
+    "extratos": 251,
+    "acerto1": 0.6507,
+    "ic1": [
+     0.5976,
+     0.7012
+    ],
+    "acerto5": 0.8699,
+    "ic5": [
+     0.834,
+     0.9057
+    ],
+    "mrr": 0.733,
+    "exato1": 0.5631,
+    "exato5": 0.6746,
+    "exatoMrr": 0.6232,
+    "ms": 0.53
+   },
+   "reordenada": {
+    "n": 753,
+    "extratos": 251,
+    "acerto1": 0.6906,
+    "ic1": [
+     0.6375,
+     0.7424
+    ],
+    "acerto5": 0.8725,
+    "ic5": [
+     0.8379,
+     0.9057
+    ],
+    "mrr": 0.762,
+    "exato1": 0.5697,
+    "exato5": 0.676,
+    "exatoMrr": 0.6282,
+    "ms": 1.47
+   }
+  },
+  "B": {
+   "palavra": {
+    "n": 734,
+    "extratos": 251,
+    "acerto1": 0.951,
+    "ic1": [
+     0.9298,
+     0.9685
+    ],
+    "acerto5": 0.9959,
+    "ic5": [
+     0.9905,
+     1.0
+    ],
+    "mrr": 0.9713,
+    "exato1": 0.9414,
+    "exato5": 0.9959,
+    "exatoMrr": 0.9655,
+    "ms": 0.5
+   },
+   "significado": {
+    "n": 734,
+    "extratos": 251,
+    "acerto1": 0.5518,
+    "ic1": [
+     0.5014,
+     0.5978
+    ],
+    "acerto5": 0.7343,
+    "ic5": [
+     0.69,
+     0.7754
+    ],
+    "mrr": 0.6359,
+    "exato1": 0.515,
+    "exato5": 0.7112,
+    "exatoMrr": 0.6052,
+    "ms": 0.18
+   },
+   "hibrida": {
+    "n": 734,
+    "extratos": 251,
+    "acerto1": 0.9455,
+    "ic1": [
+     0.9237,
+     0.9634
+    ],
+    "acerto5": 0.9905,
+    "ic5": [
+     0.9795,
+     0.9986
+    ],
+    "mrr": 0.9675,
+    "exato1": 0.936,
+    "exato5": 0.9905,
+    "exatoMrr": 0.9617,
+    "ms": 0.73
+   },
+   "reordenada": {
+    "n": 734,
+    "extratos": 251,
+    "acerto1": 0.9755,
+    "ic1": [
+     0.9592,
+     0.9878
+    ],
+    "acerto5": 0.9959,
+    "ic5": [
+     0.9905,
+     1.0
+    ],
+    "mrr": 0.9845,
+    "exato1": 0.9659,
+    "exato5": 0.9959,
+    "exatoMrr": 0.9786,
+    "ms": 1.95
+   }
+  },
+  "todas": {
+   "palavra": {
+    "n": 1487,
+    "extratos": 251,
+    "acerto1": 0.8077,
+    "ic1": [
+     0.7776,
+     0.8358
+    ],
+    "acerto5": 0.9193,
+    "ic5": [
+     0.8969,
+     0.9409
+    ],
+    "mrr": 0.8527,
+    "exato1": 0.7451,
+    "exato5": 0.8299,
+    "exatoMrr": 0.7887,
+    "ms": 0.44
+   },
+   "significado": {
+    "n": 1487,
+    "extratos": 251,
+    "acerto1": 0.5683,
+    "ic1": [
+     0.5318,
+     0.6046
+    ],
+    "acerto5": 0.7909,
+    "ic5": [
+     0.7641,
+     0.8154
+    ],
+    "mrr": 0.6673,
+    "exato1": 0.4976,
+    "exato5": 0.6759,
+    "exatoMrr": 0.5834,
+    "ms": 0.18
+   },
+   "hibrida": {
+    "n": 1487,
+    "extratos": 251,
+    "acerto1": 0.7962,
+    "ic1": [
+     0.7673,
+     0.8233
+    ],
+    "acerto5": 0.9294,
+    "ic5": [
+     0.911,
+     0.9477
+    ],
+    "mrr": 0.8487,
+    "exato1": 0.7471,
+    "exato5": 0.8305,
+    "exatoMrr": 0.7903,
+    "ms": 0.64
+   },
+   "reordenada": {
+    "n": 1487,
+    "extratos": 251,
+    "acerto1": 0.8312,
+    "ic1": [
+     0.8042,
+     0.8592
+    ],
+    "acerto5": 0.9334,
+    "ic5": [
+     0.9151,
+     0.9503
+    ],
+    "mrr": 0.8718,
+    "exato1": 0.7653,
+    "exato5": 0.8339,
+    "exatoMrr": 0.8011,
+    "ms": 1.73
+   }
+  }
+ },
+ "ambiguas": {
+  "ajuste": {
+   "A": {
+    "n": 15,
+    "de": 894,
+    "acerto1SemElas": {
+     "palavra": 0.8589,
+     "significado": 0.777,
+     "hibrida": 0.8692,
+     "reordenada": 0.8828
+    },
+    "acerto1SoNelas": {
+     "palavra": 0.4,
+     "significado": 0.4,
+     "hibrida": 0.4667,
+     "reordenada": 0.4
+    }
+   },
+   "B": {
+    "n": 15,
+    "de": 864,
+    "acerto1SemElas": {
+     "palavra": 0.9658,
+     "significado": 0.5406,
+     "hibrida": 0.9588,
+     "reordenada": 0.9788
+    },
+    "acerto1SoNelas": {
+     "palavra": 0.8667,
+     "significado": 0.4,
+     "hibrida": 0.8667,
+     "reordenada": 0.8667
+    }
+   }
+  },
+  "prova": {
+   "A": {
+    "n": 225,
+    "de": 753,
+    "acerto1SemElas": {
+     "palavra": 0.8845,
+     "significado": 0.7746,
+     "hibrida": 0.8996,
+     "reordenada": 0.9167
+    },
+    "acerto1SoNelas": {
+     "palavra": 0.16,
+     "significado": 0.1378,
+     "hibrida": 0.0667,
+     "reordenada": 0.16
+    }
+   },
+   "B": {
+    "n": 219,
+    "de": 734,
+    "acerto1SemElas": {
+     "palavra": 0.9398,
+     "significado": 0.5029,
+     "hibrida": 0.932,
+     "reordenada": 0.9689
+    },
+    "acerto1SoNelas": {
+     "palavra": 0.9772,
+     "significado": 0.6667,
+     "hibrida": 0.9772,
+     "reordenada": 0.9909
+    }
+   }
+  }
+ },
+ "ganhoSobrePalavra": {
+  "A": {
+   "significado": {
+    "ganho1": -0.0837,
+    "ic": [
+     -0.1209,
+     -0.0438
+    ]
+   },
+   "hibrida": {
+    "ganho1": -0.0173,
+    "ic": [
+     -0.0425,
+     0.008
+    ]
+   },
+   "reordenada": {
+    "ganho1": 0.0226,
+    "ic": [
+     0.0053,
+     0.0425
+    ]
+   }
+  },
+  "B": {
+   "significado": {
+    "ganho1": -0.3992,
+    "ic": [
+     -0.4467,
+     -0.3523
+    ]
+   },
+   "hibrida": {
+    "ganho1": -0.0054,
+    "ic": [
+     -0.0163,
+     0.0041
+    ]
+   },
+   "reordenada": {
+    "ganho1": 0.0245,
+    "ic": [
+     0.0109,
+     0.0408
+    ]
+   }
+  }
+ },
+ "recusa": {
+  "ajuste": {
+   "palavra": {
+    "recusaCerta": [
+     13,
+     15
+    ],
+    "recusaComExtratoRetirado": 0.7867,
+    "recusaIndevida": 0.0813,
+    "recusouEAcertaria": 0.0455,
+    "recusouEErraria": 0.0358,
+    "acertoQuandoResponde": 0.9375
+   },
+   "significado": {
+    "recusaCerta": [
+     0,
+     15
+    ],
+    "recusaComExtratoRetirado": 0.0728,
+    "recusaIndevida": 0.0313,
+    "recusouEAcertaria": 0.0051,
+    "recusouEErraria": 0.0262,
+    "acertoQuandoResponde": 0.6723
+   },
+   "hibrida": {
+    "recusaCerta": [
+     15,
+     15
+    ],
+    "recusaComExtratoRetirado": 0.8015,
+    "recusaIndevida": 0.0813,
+    "recusouEAcertaria": 0.0455,
+    "recusouEErraria": 0.0358,
+    "acertoQuandoResponde": 0.9399
+   },
+   "reordenada": {
+    "recusaCerta": [
+     15,
+     15
+    ],
+    "recusaComExtratoRetirado": 0.8032,
+    "recusaIndevida": 0.066,
+    "recusouEAcertaria": 0.0466,
+    "recusouEErraria": 0.0193,
+    "acertoQuandoResponde": 0.9403
+   }
+  },
+  "prova": {
+   "palavra": {
+    "recusaCerta": [
+     14,
+     15
+    ],
+    "recusaComExtratoRetirado": 0.6994,
+    "recusaIndevida": 0.0693,
+    "recusouEAcertaria": 0.0296,
+    "recusouEErraria": 0.0397,
+    "acertoQuandoResponde": 0.836
+   },
+   "significado": {
+    "recusaCerta": [
+     1,
+     15
+    ],
+    "recusaComExtratoRetirado": 0.0646,
+    "recusaIndevida": 0.0323,
+    "recusouEAcertaria": 0.0047,
+    "recusouEErraria": 0.0276,
+    "acertoQuandoResponde": 0.5823
+   },
+   "hibrida": {
+    "recusaCerta": [
+     14,
+     15
+    ],
+    "recusaComExtratoRetirado": 0.7034,
+    "recusaIndevida": 0.0652,
+    "recusouEAcertaria": 0.0303,
+    "recusouEErraria": 0.035,
+    "acertoQuandoResponde": 0.8194
+   },
+   "reordenada": {
+    "recusaCerta": [
+     15,
+     15
+    ],
+    "recusaComExtratoRetirado": 0.7001,
+    "recusaIndevida": 0.0545,
+    "recusouEAcertaria": 0.041,
+    "recusouEErraria": 0.0134,
+    "acertoQuandoResponde": 0.8357
+   }
+  }
+ }
+}

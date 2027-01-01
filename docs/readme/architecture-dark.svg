@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 652" width="1200" height="652" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"><title id="t">Arquivo Vivo architecture</title><desc id="d">The question runs a word search and a meaning search over 549 contracts. A calibrated sum picks 30 candidates and a small trained reranker orders them. The refusal check lets the answer out only when the contract covers the question. The person gets the amount and the passage that proves it.</desc><rect width="1200" height="652" rx="28" fill="#08191d"/>
+<path d="M360 112L428 112" fill="none" stroke="#c6d56a" stroke-width="3" stroke-linecap="round"/>
+<path d="M438 112L424 104L424 120Z" fill="#c6d56a" stroke="#c6d56a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M360 112L386 112Q400 112 400 126L400 272Q400 286 414 286L428 286" fill="none" stroke="#c6d56a" stroke-width="3" stroke-linecap="round"/>
+<path d="M438 286L424 278L424 294Z" fill="#c6d56a" stroke="#c6d56a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M360 330L428 330" fill="none" stroke="#c6d56a" stroke-width="3" stroke-linecap="round"/>
+<path d="M438 330L424 322L424 338Z" fill="#c6d56a" stroke="#c6d56a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M200 252L200 224Q200 210 214 210L586 210Q600 210 600 196L600 180" fill="none" stroke="#c6d56a" stroke-width="3" stroke-linecap="round"/>
+<path d="M600 170L592 184L608 184Z" fill="#c6d56a" stroke="#c6d56a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M760 112L828 112" fill="none" stroke="#c6d56a" stroke-width="3" stroke-linecap="round"/>
+<path d="M838 112L824 104L824 120Z" fill="#c6d56a" stroke="#c6d56a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M760 308L786 308Q800 308 800 294L800 156Q800 142 814 142L828 142" fill="none" stroke="#c6d56a" stroke-width="3" stroke-linecap="round"/>
+<path d="M838 142L824 134L824 150Z" fill="#c6d56a" stroke="#c6d56a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M1000 168L1000 240" fill="none" stroke="#c6d56a" stroke-width="3" stroke-linecap="round"/>
+<path d="M1000 250L1008 236L992 236Z" fill="#c6d56a" stroke="#c6d56a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M1000 364L1000 436" fill="none" stroke="#c6d56a" stroke-width="3" stroke-linecap="round"/>
+<path d="M1000 446L1008 432L992 432Z" fill="#c6d56a" stroke="#c6d56a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M840 504L772 504" fill="none" stroke="#c6d56a" stroke-width="3" stroke-linecap="round"/>
+<path d="M762 504L776 512L776 496Z" fill="#c6d56a" stroke="#c6d56a" stroke-width="2" stroke-linejoin="round"/>
+<text x="800" y="492.0" font-size="17" fill="#b4c6c4" text-anchor="middle">covers</text>
+<path d="M440 504L372 504" fill="none" stroke="#c6d56a" stroke-width="3" stroke-linecap="round"/>
+<path d="M362 504L376 512L376 496Z" fill="#c6d56a" stroke="#c6d56a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="40" y="56" width="320" height="112" rx="20" fill="#2c4a33" stroke="#2c4a33" stroke-width="2.5"/>
+<text x="62" y="95.5" font-size="22" font-weight="700" fill="#eef5cc">Question</text>
+<text x="62" y="121.5" font-size="18" fill="#eef5cc">by subject, or with a name or</text>
+<text x="62" y="144.5" font-size="18" fill="#eef5cc">number</text>
+<rect x="440" y="56" width="320" height="112" rx="20" fill="#12303a" stroke="#c6d56a" stroke-width="2.5"/>
+<text x="462" y="107" font-size="22" font-weight="700" fill="#f4f8e4">Word search</text>
+<text x="462" y="133" font-size="18" fill="#b4c6c4">BM25, tuned for Portuguese</text>
+<rect x="840" y="56" width="320" height="112" rx="20" fill="#12303a" stroke="#c6d56a" stroke-width="2.5"/>
+<text x="862" y="107" font-size="22" font-weight="700" fill="#f4f8e4">Hybrid</text>
+<text x="862" y="133" font-size="18" fill="#b4c6c4">calibrated sum, keeps 30</text>
+<rect x="40" y="252" width="320" height="112" rx="20" fill="#2c4a33" stroke="#2c4a33" stroke-width="2.5"/>
+<text x="62" y="303" font-size="22" font-weight="700" fill="#eef5cc">549 contracts</text>
+<text x="62" y="329" font-size="18" fill="#eef5cc">people&#x27;s names removed</text>
+<rect x="440" y="252" width="320" height="112" rx="20" fill="#c6d56a" stroke="#c6d56a" stroke-width="2.5"/>
+<text x="462" y="303" font-size="22" font-weight="700" fill="#101014">Meaning search</text>
+<text x="462" y="329" font-size="18" fill="#101014">2 MB word table that imitates E5</text>
+<rect x="840" y="252" width="320" height="112" rx="20" fill="#c6d56a" stroke="#c6d56a" stroke-width="2.5"/>
+<text x="862" y="303" font-size="22" font-weight="700" fill="#101014">Reranker</text>
+<text x="862" y="329" font-size="18" fill="#101014">14 signals, one weight each</text>
+<rect x="840" y="448" width="320" height="112" rx="20" fill="#c6d56a" stroke="#c6d56a" stroke-width="2.5"/>
+<text x="862" y="487.5" font-size="22" font-weight="700" fill="#101014">Refusal check</text>
+<text x="862" y="513.5" font-size="18" fill="#101014">does the contract cover the</text>
+<text x="862" y="536.5" font-size="18" fill="#101014">question?</text>
+<rect x="440" y="448" width="320" height="112" rx="20" fill="#2c4a33" stroke="#2c4a33" stroke-width="2.5"/>
+<text x="462" y="499" font-size="22" font-weight="700" fill="#eef5cc">Answer</text>
+<text x="462" y="525" font-size="18" fill="#eef5cc">amount, passage and source</text>
+<rect x="40" y="448" width="320" height="112" rx="20" fill="#ffdf4d" stroke="#ffdf4d" stroke-width="2.5"/>
+<text x="62" y="499" font-size="22" font-weight="700" fill="#2b2300">Reader</text>
+<text x="62" y="525" font-size="18" fill="#2b2300">checks the passage</text>
+<rect x="44" y="602" width="24" height="18" rx="7" fill="#c6d56a" stroke="#c6d56a" stroke-width="2"/><text x="77" y="617" font-size="17" fill="#b4c6c4">Trained model</text>
+<rect x="228.96328125000002" y="602" width="24" height="18" rx="7" fill="#12303a" stroke="#c6d56a" stroke-width="2"/><text x="261.96328125" y="617" font-size="17" fill="#b4c6c4">Fixed code</text>
+<rect x="386.09921875000003" y="602" width="24" height="18" rx="7" fill="#ffdf4d" stroke="#ffdf4d" stroke-width="2"/><text x="419.09921875000003" y="617" font-size="17" fill="#b4c6c4">Person</text>
+<rect x="512.22546875" y="602" width="24" height="18" rx="7" fill="#2c4a33" stroke="#2c4a33" stroke-width="2"/><text x="545.22546875" y="617" font-size="17" fill="#b4c6c4">Data</text></svg>
