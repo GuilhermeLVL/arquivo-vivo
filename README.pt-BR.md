@@ -6,7 +6,7 @@
 
 ![Quatro linhas saem de uma pergunta sobre controle de pombos e chegam a folhas de contrato agrupadas por assunto. Três chegam na certa. Um cartão mostra o valor e o trecho destacado](docs/screen.webp)
 
-**[Abra no navegador](https://full-stack-ai-portfolio.vercel.app/projects?p=arquivo)**
+**[Abra no navegador](https://full-stack-ai-portfolio.vercel.app/projects?p=arquivo)** (tela em português, inglês, espanhol e chinês; os contratos estão em português)
 
 ## O problema
 

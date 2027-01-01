@@ -6,7 +6,7 @@ English · [Português](README.pt-BR.md) · [Español](README.es.md)
 
 ![Four lines leave a question about pest control and reach small contract sheets grouped by subject. Three reach the right one. A card shows the amount and the highlighted passage](docs/screen.webp)
 
-**[Try it in the browser](https://full-stack-ai-portfolio.vercel.app/projects?p=arquivo)** (interface in Portuguese)
+**[Try it in the browser](https://full-stack-ai-portfolio.vercel.app/projects?p=arquivo)** (screen in Portuguese, English, Spanish and Chinese; the contracts are in Portuguese)
 
 ## The problem
 

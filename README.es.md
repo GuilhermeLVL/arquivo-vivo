@@ -6,7 +6,7 @@
 
 ![Cuatro líneas salen de una pregunta sobre control de palomas y llegan a hojas de contrato agrupadas por tema. Tres llegan a la correcta. Una tarjeta muestra el valor y el fragmento resaltado](docs/screen.webp)
 
-**[Ábrelo en el navegador](https://full-stack-ai-portfolio.vercel.app/projects?p=arquivo)** (interfaz en portugués)
+**[Ábrelo en el navegador](https://full-stack-ai-portfolio.vercel.app/projects?p=arquivo)** (pantalla en portugués, inglés, español y chino; los contratos están en portugués)
 
 ## El problema
 
