@@ -116,7 +116,9 @@ Quinze perguntas são poucas: 15 de 15 ainda é compatível com cerca de 20% de 
 
 **O que rodou:** 54 testes, inclusive as mesmas respostas em Python e JavaScript e o armazém de vetores em Postgres 16 com pgvector 0.6.0. Também o lint, a avaliação completa e a API sobre o Postgres.
 
-**O que não rodou:** a imagem Docker e o `docker compose`, o fluxo do GitHub Actions e o Terraform. Foram escritos e nunca executados. Nada foi criado na AWS.
+A cada envio, o GitHub Actions roda os testes com Postgres, falha se o acerto cair, monta a imagem Docker e a liga.
+
+**O que não rodou:** o `docker compose` e o Terraform. Foram escritos e nunca executados. Nada foi criado na AWS.
 
 ## Como rodar
 

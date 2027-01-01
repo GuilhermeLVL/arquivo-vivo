@@ -116,7 +116,9 @@ Fifteen questions are few: 15 of 15 is still compatible with about 20% of failur
 
 **What ran:** 54 tests, including the same answers in Python and JavaScript and the vector store on Postgres 16 with pgvector 0.6.0. Also the lint, the full evaluation and the API on top of Postgres.
 
-**What has not run:** the Docker image and `docker compose`, the GitHub Actions workflow and the Terraform. They were written and never executed. Nothing was created on AWS.
+On every push, GitHub Actions runs the tests against Postgres, fails if accuracy drops, builds the Docker image and starts it.
+
+**What has not run:** `docker compose` and the Terraform. They were written and never executed. Nothing was created on AWS.
 
 ## Run it
 

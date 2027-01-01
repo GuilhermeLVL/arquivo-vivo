@@ -116,7 +116,9 @@ Quince preguntas son pocas: 15 de 15 todavía es compatible con cerca de 20% de 
 
 **Qué se ejecutó:** 54 pruebas, incluidas las mismas respuestas en Python y JavaScript y el almacén de vectores en Postgres 16 con pgvector 0.6.0. También el lint, la evaluación completa y la API sobre Postgres.
 
-**Qué no se ejecutó:** la imagen Docker y `docker compose`, el flujo de GitHub Actions y Terraform. Se escribieron y nunca se ejecutaron. No se creó nada en AWS.
+En cada envío, GitHub Actions ejecuta las pruebas con Postgres, falla si baja el acierto, construye la imagen Docker y la arranca.
+
+**Qué no se ejecutó:** `docker compose` y Terraform. Se escribieron y nunca se ejecutaron. No se creó nada en AWS.
 
 ## Cómo ejecutarlo
 
